@@ -352,7 +352,7 @@ DEPENDENCIES
   sprockets
 
 RUBY VERSION
-  ruby 3.2.11
+  ruby 3.3.14
 
 BUNDLED WITH
   4.0.12

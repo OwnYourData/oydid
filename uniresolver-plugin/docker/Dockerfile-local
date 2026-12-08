@@ -1,4 +1,4 @@
-FROM ruby:3.2.11
+FROM ruby:3.3.14-bookworm@sha256:ee10e54a2f6f8c726fc9bcccd1a1fc130117533a9442618c9ac7c2b753d58a9a
 LABEL org.opencontainers.image.authors="Christoph Fabianek <christoph@ownyourdata.eu>"
 
 WORKDIR /usr/src/app

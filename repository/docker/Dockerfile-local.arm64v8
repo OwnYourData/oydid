@@ -1,4 +1,4 @@
-FROM arm64v8/ruby:3.2.11
+FROM arm64v8/ruby:3.3.14-bookworm@sha256:2b775e3862ddc737f3d90ed312ad156be61202d01f152d484e33f5c28d36b39b
 LABEL org.opencontainers.image.authors="Christoph Fabianek <christoph@ownyourdata.eu>"
 
 WORKDIR /usr/src/app
